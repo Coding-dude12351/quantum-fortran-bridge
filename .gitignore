@@ -1,0 +1,26 @@
+# --- Fortran / C Compiled Binaries ---
+*.so
+*.o
+*.mod
+*.a
+*.exe
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+qiskit-env/
+venv/
+env/
+.env
+
+# --- Qiskit / Jupyter ---
+.ipynb_checkpoints
+*.log
+qiskit_runtime/
+
+# --- OS / IDE ---
+.DS_Store
+.vscode/
+.idea/
